@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Дурак - Игра</title>
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🎴 Дурак</h1>
+            <div class="game-info">
+                <div class="player-info">
+                    <span id="player1-name">Игрок 1</span>
+                    <span id="player1-cards">Карт: 6</span>
+                </div>
+                <div class="trump-suit">
+                    <span>Козырь: </span>
+                    <span id="trump-display">♠</span>
+                </div>
+                <div class="player-info">
+                    <span id="player2-name">Игрок 2</span>
+                    <span id="player2-cards">Карт: 6</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="game-area">
+            <div class="opponent-area">
+                <div class="opponent-cards" id="opponent-cards">
+                    <!-- Карты противника -->
+                </div>
+            </div>
+
+            <div class="table-area" id="table-area">
+                <div class="attack-cards" id="attack-cards"></div>
+                <div class="defense-cards" id="defense-cards"></div>
+            </div>
+
+            <div class="player-area">
+                <div class="player-cards" id="player-cards">
+                    <!-- Карты игрока -->
+                </div>
+            </div>
+        </div>
+
+        <div class="controls">
+            <button id="pass-btn" class="btn btn-secondary" disabled>Бито</button>
+            <button id="take-btn" class="btn btn-danger" disabled>Взять</button>
+            <button id="beat-btn" class="btn btn-primary" disabled>Отбить</button>
+            <button id="attack-btn" class="btn btn-success" disabled>Подкинуть</button>
+        </div>
+
+        <div class="deck-info">
+            <div class="deck-count">
+                <span>Колода: </span>
+                <span id="deck-count">24</span>
+            </div>
+        </div>
+
+        <div class="message" id="message"></div>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>
